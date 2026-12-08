@@ -1,0 +1,38 @@
+bsty-miner
+
+Copyright (c) 2026 The bsty-miner authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party code included in this tree keeps its own license:
+
+src/core/yespower/        openwall yespower, Copyright 2009 Colin Percival,
+                          2012-2019 Alexander Peslyak. Permissive license
+                          ("Redistribution and use in source and binary forms,
+                          with or without modification, are permitted.").
+                          Vendored unmodified except two marked hunks in
+                          sha256.c (hardware SHA hook), see
+                          src/core/yespower/LOCAL_CHANGES.
+tools/ref/wallet_yescrypt/ GlobalBoost-Y wallet copy of yescrypt 0.5,
+                          Copyright 2009 Colin Percival, 2013-2014 Alexander
+                          Peslyak; same permissive license. Used only by the
+                          verification tools, never by the miner.
+src/third_party/cJSON.*   cJSON, MIT license (src/third_party/cJSON-LICENSE).
+src/third_party/sse2neon.h sse2neon, MIT license (see file header).

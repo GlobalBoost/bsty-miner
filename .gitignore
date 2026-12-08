@@ -1,0 +1,5 @@
+﻿build*/
+/bsty-miner
+/bsty-miner.exe
+__pycache__/
+prebuilt/
